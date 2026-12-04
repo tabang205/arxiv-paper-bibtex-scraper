@@ -1,0 +1,22 @@
+{
+  "title": "ArXiv Paper & BibTeX Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Search query",
+      "type": "string",
+      "description": "ArXiv search query (e.g., all:duckdb, cat:cs.AI, ti:agent).",
+      "default": "all:llm agent",
+      "editor": "textfield"
+    },
+    "maxResults": {
+      "title": "Max papers",
+      "type": "integer",
+      "description": "Maximum number of papers to return.",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 100
+    }
+  }
+}

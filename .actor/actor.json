@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "arxiv-paper-bibtex-scraper",
+  "title": "ArXiv Paper & BibTeX Scraper",
+  "description": "Searches ArXiv papers via the official Atom API and outputs structured metadata, PDF links, and ready-to-paste BibTeX citations.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "output": "./output_schema.json",
+  "environmentVariables": {}
+}

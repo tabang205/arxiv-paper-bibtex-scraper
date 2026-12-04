@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "ArXiv Papers & BibTeX Output",
+  "properties": {
+    "papers": {
+      "type": "string",
+      "title": "Scraped ArXiv papers dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

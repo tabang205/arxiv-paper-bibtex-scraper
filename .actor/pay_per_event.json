@@ -1,0 +1,9 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "events": {
+    "paper-fetched": {
+      "eventTitle": "Paper fetched",
+      "eventPriceUsd": 0.002
+    }
+  }
+}
